@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contenu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+
+.left {
+    background-color: white;
+}
+
+.left h1 {
+    font-size: 15px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.left input {
+    background-color: rgba(165, 154, 154, 0.5);
+}
+
+.left p {
+    font-size: 5px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.left .submit {
+    color: red;
+    border-radius: 20px;
+}
